@@ -53,7 +53,7 @@ The following preprocessing steps were performed:
 
 ---
 
-## 🤖 Machine Learning Model
+## Machine Learning Model
 
 ### XGBoost Regressor
 
